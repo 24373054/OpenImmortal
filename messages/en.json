@@ -1,0 +1,152 @@
+{
+  "common": {
+    "appName": "Yingzhou Developer Community",
+    "loading": "Loading...",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "logout": "Logout"
+  },
+  "theme": {
+    "light": "Light Mode",
+    "dark": "Dark Mode",
+    "system": "System"
+  },
+  "language": {
+    "zh": "中文",
+    "en": "English"
+  },
+  "auth": {
+    "title": "Welcome to Yingzhou Developer Community",
+    "subtitle": "The Last Era of a Civilization Recorded on Chain",
+    "emailPlaceholder": "Enter your email",
+    "passwordPlaceholder": "Enter password",
+    "confirmPasswordPlaceholder": "Confirm password",
+    "codePlaceholder": "Enter verification code",
+    "sendCode": "Send Code",
+    "resendCode": "Resend ({seconds}s)",
+    "login": "Login",
+    "register": "Register",
+    "registerNow": "Register Now",
+    "hasAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "loggingIn": "Logging in...",
+    "registering": "Registering...",
+    "sendingCode": "Sending...",
+    "emailRequired": "Please enter your email",
+    "emailInvalid": "Please enter a valid email",
+    "passwordRequired": "Please enter password",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "passwordMismatch": "Passwords do not match",
+    "codeRequired": "Please enter verification code",
+    "codeSent": "Verification code sent to your email",
+    "loginSuccess": "Login successful",
+    "registerSuccess": "Registration successful",
+    "loginFailed": "Login failed, please try again",
+    "registerFailed": "Registration failed, please try again",
+    "emailExists": "Email already registered",
+    "invalidCredentials": "Invalid email or password",
+    "verificationCodeSubject": "[Yingzhou] Your Verification Code",
+    "verificationCodeBody": "Your verification code is: {code}, valid for 5 minutes. Do not share with others.",
+    "loginWithPassword": "Password Login",
+    "loginWithCode": "Code Login",
+    "forgotPassword": "Forgot password?",
+    "resetPassword": "Reset Password",
+    "resetPasswordTitle": "Reset Password",
+    "resetPasswordDesc": "Enter your email and we'll send you a verification code",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "resetSuccess": "Password reset successful",
+    "backToLogin": "Back to Login"
+  },
+  "waitingList": {
+    "title": "Join the Waiting List",
+    "description": "Be among the first to experience and get the latest updates",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Your email",
+    "interestLabel": "What are you interested in? (Multiple choice)",
+    "customMessageLabel": "Anything else you'd like to tell us? (Optional)",
+    "customMessagePlaceholder": "Share your thoughts, suggestions or expectations...",
+    "gamePlay": "Gameplay",
+    "web3Tech": "Web3 Technology",
+    "aiNarrative": "AI Narrative",
+    "community": "Community",
+    "submit": "Submit",
+    "submitting": "Submitting...",
+    "success": "Thank you for your interest! We'll contact you soon.",
+    "alreadyJoined": "You're already on the waiting list",
+    "error": "Submission failed, please try again later"
+  },
+  "nav": {
+    "home": "Home",
+    "announcements": "Announcements",
+    "progress": "Progress",
+    "docs": "Docs",
+    "community": "Community",
+    "waitingList": "Waiting List"
+  },
+  "home": {
+    "hero": {
+      "title": "Yingzhou",
+      "subtitle": "Immortal Ledger",
+      "description": "The Last Era of a Civilization Recorded on the Blockchain",
+      "cta": "Join Waiting List"
+    },
+    "features": {
+      "title": "Core Features",
+      "blockchain": {
+        "title": "On-Chain Civilization",
+        "description": "All existence, interactions, and history recorded in smart contracts"
+      },
+      "ai": {
+        "title": "AI-Driven Narrative",
+        "description": "AI-NPCs generate dynamic dialogues based on world state"
+      },
+      "nft": {
+        "title": "Digital Being NFT",
+        "description": "Players as contracts, every interaction is an on-chain transaction"
+      },
+      "immutable": {
+        "title": "Immutable History",
+        "description": "Civilization's memory permanently stored on blockchain"
+      }
+    },
+    "stats": {
+      "waitingList": "Waiting List",
+      "announcements": "Announcements",
+      "progress": "Progress"
+    }
+  },
+  "announcements": {
+    "title": "Development Announcements",
+    "latest": "Latest",
+    "all": "All Announcements",
+    "readMore": "Read More",
+    "noAnnouncements": "No announcements yet"
+  },
+  "progress": {
+    "title": "Development Progress",
+    "overview": "Project Overview",
+    "milestones": "Milestones",
+    "currentPhase": "Current Phase",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "planned": "Planned",
+    "percentage": "Completion"
+  },
+  "footer": {
+    "description": "A digital civilization epic eternally preserved on the blockchain",
+    "links": {
+      "about": "About",
+      "contact": "Contact",
+      "privacy": "Privacy",
+      "terms": "Terms"
+    },
+    "copyright": "© 2025 Yingzhou. All rights reserved."
+  }
+}

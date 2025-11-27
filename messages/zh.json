@@ -1,0 +1,152 @@
+{
+  "common": {
+    "appName": "瀛州纪开发者社区",
+    "loading": "加载中...",
+    "submit": "提交",
+    "cancel": "取消",
+    "confirm": "确认",
+    "close": "关闭",
+    "save": "保存",
+    "edit": "编辑",
+    "delete": "删除",
+    "search": "搜索",
+    "logout": "退出登录"
+  },
+  "theme": {
+    "light": "浅色模式",
+    "dark": "深色模式",
+    "system": "跟随系统"
+  },
+  "language": {
+    "zh": "中文",
+    "en": "English"
+  },
+  "auth": {
+    "title": "欢迎来到瀛州纪开发者社区",
+    "subtitle": "一个被记录在链上的文明的最后纪元",
+    "emailPlaceholder": "请输入您的邮箱",
+    "passwordPlaceholder": "请输入密码",
+    "confirmPasswordPlaceholder": "请确认密码",
+    "codePlaceholder": "请输入验证码",
+    "sendCode": "发送验证码",
+    "resendCode": "重新发送 ({seconds}s)",
+    "login": "登录",
+    "register": "注册",
+    "registerNow": "立即注册",
+    "hasAccount": "已有账号？",
+    "noAccount": "还没有账号？",
+    "loggingIn": "登录中...",
+    "registering": "注册中...",
+    "sendingCode": "发送中...",
+    "emailRequired": "请输入邮箱地址",
+    "emailInvalid": "请输入有效的邮箱地址",
+    "passwordRequired": "请输入密码",
+    "passwordTooShort": "密码至少需要6个字符",
+    "passwordMismatch": "两次输入的密码不一致",
+    "codeRequired": "请输入验证码",
+    "codeSent": "验证码已发送到您的邮箱",
+    "loginSuccess": "登录成功",
+    "registerSuccess": "注册成功",
+    "loginFailed": "登录失败，请重试",
+    "registerFailed": "注册失败，请重试",
+    "emailExists": "该邮箱已被注册",
+    "invalidCredentials": "邮箱或密码错误",
+    "verificationCodeSubject": "【瀛州纪】您的验证码",
+    "verificationCodeBody": "您的验证码是：{code}，有效期5分钟。请勿泄露给他人。",
+    "loginWithPassword": "密码登录",
+    "loginWithCode": "验证码登录",
+    "forgotPassword": "忘记密码？",
+    "resetPassword": "重置密码",
+    "resetPasswordTitle": "重置密码",
+    "resetPasswordDesc": "请输入您的邮箱，我们将发送验证码",
+    "newPassword": "新密码",
+    "confirmNewPassword": "确认新密码",
+    "resetSuccess": "密码重置成功",
+    "backToLogin": "返回登录"
+  },
+  "waitingList": {
+    "title": "加入等候名单",
+    "description": "成为首批体验者，获取游戏发布的第一手消息",
+    "namePlaceholder": "您的姓名",
+    "emailPlaceholder": "您的邮箱",
+    "interestLabel": "您对什么感兴趣？（可多选）",
+    "customMessageLabel": "还有什么想对我们说的？（选填）",
+    "customMessagePlaceholder": "分享您的想法、建议或期待...",
+    "gamePlay": "游戏玩法",
+    "web3Tech": "Web3技术",
+    "aiNarrative": "AI叙事",
+    "community": "社区建设",
+    "submit": "提交申请",
+    "submitting": "提交中...",
+    "success": "感谢您的关注！我们会尽快与您联系。",
+    "alreadyJoined": "您已经在等候名单中了",
+    "error": "提交失败，请稍后重试"
+  },
+  "nav": {
+    "home": "首页",
+    "announcements": "公告",
+    "progress": "开发进度",
+    "docs": "文档",
+    "community": "社区",
+    "waitingList": "等候名单"
+  },
+  "home": {
+    "hero": {
+      "title": "瀛州纪",
+      "subtitle": "Immortal Ledger",
+      "description": "一个被记录在链上的文明的最后纪元",
+      "cta": "加入等候名单"
+    },
+    "features": {
+      "title": "核心特色",
+      "blockchain": {
+        "title": "全链上文明",
+        "description": "所有存在、交互、历史都记录在智能合约中"
+      },
+      "ai": {
+        "title": "AI驱动叙事",
+        "description": "AI-NPC根据世界状态生成动态对话"
+      },
+      "nft": {
+        "title": "数字生命NFT",
+        "description": "玩家即合约，每次交互都是链上交易"
+      },
+      "immutable": {
+        "title": "不可篡改的历史",
+        "description": "文明的记忆永久存储在区块链上"
+      }
+    },
+    "stats": {
+      "waitingList": "等候名单",
+      "announcements": "公告发布",
+      "progress": "开发进度"
+    }
+  },
+  "announcements": {
+    "title": "开发公告",
+    "latest": "最新公告",
+    "all": "全部公告",
+    "readMore": "阅读更多",
+    "noAnnouncements": "暂无公告"
+  },
+  "progress": {
+    "title": "开发进度",
+    "overview": "项目概览",
+    "milestones": "里程碑",
+    "currentPhase": "当前阶段",
+    "completed": "已完成",
+    "inProgress": "进行中",
+    "planned": "计划中",
+    "percentage": "完成度"
+  },
+  "footer": {
+    "description": "一个永恒存续在链上的数字文明史诗",
+    "links": {
+      "about": "关于我们",
+      "contact": "联系我们",
+      "privacy": "隐私政策",
+      "terms": "服务条款"
+    },
+    "copyright": "© 2025 瀛州纪. 保留所有权利。"
+  }
+}
